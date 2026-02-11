@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>My Music Library</h1>
+
+<form id="uploadForm">
+<input name="title" placeholder="Title" required />
+<input name="artist" placeholder="Artist" required />
+<input name="album" placeholder="Album" />
+<input type="file" name="audio" accept="audio/*" required />
+<button>Upload</button>
+</form>
+<div class="record"></div>
+
+<h2>All Songs</h2>
+<div id="songs"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
